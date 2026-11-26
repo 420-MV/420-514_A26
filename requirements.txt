@@ -4,4 +4,6 @@ scipy
 matplotlib
 seaborn
 scikit-learn
+sklearn
 openpyxl
+ipywidgets
